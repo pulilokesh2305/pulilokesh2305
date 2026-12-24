@@ -14,8 +14,8 @@ I'm building my skills in AWS cloud services, cloud security, and automation thr
 - Terraform & Docker
 
 ## 📜 Certifications
-- AWS Networking Fundamentals – Infosys Lex (2026)
-- AWS Services – Infosys Lex (2026)
+- AWS Cloud Practitioner Essentials, AWS Skill Builder (2026)
+- AWS Networking Core Knowledge Badge, AWS Skill  Builder (2026)
 
 ## 🛠️ Languages & Technologies
 
