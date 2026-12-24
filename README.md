@@ -61,7 +61,6 @@ I'm building my skills in AWS cloud services, cloud security, and automation thr
 
 ## 📫 Connect With Me
 
-- **GitHub:** [@pulilokesh2305](https://github.com/pulilokesh2305)
 - **LinkedIn:** [Puli Lokesh](https://www.linkedin.com/in/puli-lokesh-1098b1431/)
 - **Email:** pulilokesh23@gmail.com
 
